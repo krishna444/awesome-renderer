@@ -1,0 +1,54 @@
+%-------------------------------------------------------------------------------
+% CUSTOM COLORS & SHORTCUTS
+%-------------------------------------------------------------------------------
+\definecolor{corporate-blue}{HTML}{1A365D}
+\definecolor{corporate-emerald}{HTML}{2ecc71}
+\definecolor{tech-blue}{HTML}{2C5282}
+\definecolor{burgundy}{HTML}{6B1D2F}
+\definecolor{awesome-emerald}{HTML}{2ecc71}
+\definecolor{awesome-red}{HTML}{e74c3c}
+\definecolor{awesome}{HTML}{e74c3c} % Default awesome color, can be overridden in individual CV files
+\definecolor{awesome-contrast}{HTML}{ffffff} % Contrast color for awesome, can be overridden in individual CV files
+\definecolor{awesome-light-black}{HTML}{333333}
+
+%custom color shortcuts
+\newcommand{\bg}[1]{\textcolor{burgundy}{#1}}
+\newcommand{\bgb}[1]{\textcolor{burgundy}{\textbf{#1}}}
+\newcommand{\cblue}[1]{\textcolor{corporate-blue}{#1}}
+\newcommand{\cblueb}[1]{\textcolor{corporate-blue}{\textbf{#1}}}
+\newcommand{\cemerald}[1]{\textcolor{corporate-emerald}{#1}}
+\newcommand{\ctechblue}[1]{\textcolor{tech-blue}{#1}}
+\newcommand{\cblack}[1]{\textcolor{awesome-light-black}{#1}}
+\newcommand{\cblackb}[1]{\textcolor{awesome-light-black}{\textbf{#1}}}
+\newcommand{\cblackbit}[1]{\textcolor{awesome-light-black}{\textit{\textbf{#1}}}}
+
+% Language and type toggles
+\usepackage{ifthen}
+\newcommand{\de}[1]{\ifthenelse{\equal{\cvlang}{de}}{#1}{}}
+\newcommand{\en}[1]{\ifthenelse{\equal{\cvlang}{en}}{#1}{}}
+\newcommand{\np}[1]{\ifthenelse{\equal{\cvlang}{ne}}{#1}{}}
+
+\newcommand{\forType}[2]{\ifthenelse{\equal{\cvtype}{#1}}{#2}{}}
+
+
+
+\DeclareRobustCommand{\boldit}[1]{{\bfseries\itshape #1}}
+
+%--- Basic families -------------------------------------------------
+\newcommand{\rtext}[1]{\textrm{#1}}   % explicit roman
+\newcommand{\sans}[1]{\textsf{#1}}    % explicit sans‑serif
+\newcommand{\type}[1]{\texttt{#1}}    % explicit typewriter
+
+%--- Declaration forms (grouped) ----------------------------------
+\newcommand{\rtextblock}[1]{{\rmfamily #1}}
+\newcommand{\sansblock}[1]{{\sffamily #1}}
+\newcommand{\typeblock}[1]{{\ttfamily #1}}
+
+%--- Combined style macro (example) -------------------------------
+\newcommand{\sansbold}[1]{{\sffamily\bfseries #1}}
+
+%--- Robust versions (safe in moving arguments) ------------------
+\DeclareRobustCommand{\sansbold}[1]{{\sffamily\bfseries #1}}
+
+\newfontfamily\halfboldfont[Path=source/awesome-cv/fonts/]{Roboto-MediumItalic.ttf}
+\newcommand{\halfbold}[1]{{\halfboldfont #1}}
