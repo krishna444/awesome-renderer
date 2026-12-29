@@ -12,7 +12,8 @@ ROOT=Path(__file__).resolve().parent
 gate446=Lock()
 class Packet(BaseModel):
     language:Literal['de','en','fr','es']
-    portrait:bool=True
+    portrait:bool=False
+    portraitPng:str=Field(default="",max_length=360000)
     requestId:str=Field(default='',max_length=120)
     cv:str=Field(default='',max_length=55000)
     letter:str=Field(default='',max_length=25000)
@@ -29,7 +30,7 @@ class Reader(HTMLParser):
     def handle_starttag(self,t,attrs):
         if t=='a':
             link=dict(attrs).get('href','')
-            if re.fullmatch(r'https?://[a-zA-Z0-9./-]{1,125}',link):self.links.append(link)
+            if len(link)<=125 and re.fullmatch(r'https://[a-zA-Z0-9.-]+(?:/[a-zA-Z0-9./_-]*)?',link):self.links.append(link)
         if t=='html': self.language=dict(attrs).get('lang')
         if t=='header': self.header=True
         if t=='section' and self.rows:self.page=2
@@ -60,18 +61,8 @@ def detail(section, text, de):
     if section in ('Studium', 'Education'):
         if len(parts) >= 3 and re.search(r'\d{4}', parts[2]):
             return cmd('CProle', title, parts[2]) + cmd('CPorg', ' · '.join([parts[1]] + parts[3:]))
-        rules = [
-            (r'Masterarbeit an der Universität Uppsala – ', 'Masterarbeit'),
-            (r'Bachelorarbeit – ', 'Bachelorarbeit'),
-            (r'Ausgewählte Module: ', 'Schwerpunkte'),
-            (r'Bachelorabschluss an der Tribhuvan University mit dem Ergebnis ', 'Abschluss'),
-            (r'Zu den Fächern im Bachelorstudium gehörten ', 'Schwerpunkte'),
-            (r'Das Bachelorstudium umfasste ', 'Weitere Module'),
-            (r'Uppsala University master[’\x27]s thesis — ', 'Master’s thesis'),
-            (r'Bachelor[’\x27]s thesis — ', 'Bachelor’s thesis'),
-            (r'Selected coursework: ', 'Coursework'),
-            (r'Tribhuvan University bachelor[’\x27]s result — ', 'Result'),
-            (r'Bachelor[’\x27]s coursework included ', 'Coursework')]
+        rules=[(re.escape(label)+r':\s*',label) for label in
+               ('Thesis','Abschlussarbeit','Coursework','Schwerpunkte','Details','Research','Forschung')]
         for pattern, label in rules:
             match = re.match(pattern, text)
             if match:
@@ -84,14 +75,13 @@ def detail(section, text, de):
     if section in ('Certifications','Zertifikate'):
         return line(bold(title) + (r'\hfill\quad{\color{cpSoft}\small ' + esc(' · '.join(rest)) + '}' if rest else ''))
     if section in ('Professional training','Weiterbildung'):
-        if title == 'AI Engineering' and len(rest)>1 and 'COMCAVE' in rest[1]:
-            title += ' · ' + rest.pop(0)
         return row(title, rest)
     if section in ('Earlier experience','Frühere Stationen'):
         return row(title, rest)
     return cmd('CPline', text)
 
 def build(raw,lang,letter,level):
+    raw=raw.replace('‑','-').replace('‐','-').replace(' ',' ')
     a=Reader();a.feed(raw);a.close()
     if a.language!=lang or not a.contact.strip():raise ValueError('Invalid header or language')
     name=next((v for _,k,v in a.rows if k=='h1'),'')
@@ -107,13 +97,13 @@ def build(raw,lang,letter,level):
         body.append(cmd('CPwhen',when))
         paras=[s for _,k,s in a.rows if k=='p']
         if len(paras)<4:raise ValueError('Incomplete letter')
-        body+=[cmd('CPsubject',label,subject)]+[cmd('CPletter',v) for v in paras[:-1]]
+        body+=[cmd('CPsubject','' if label==title else label,subject)]+[cmd('CPletter',v) for v in paras[:-1]]
         body.extend(cmd('CPsign',v) for v in paras[-1].splitlines())
     else:
         if a.links:
             body.append(r'\CPlinks{'+r' \enspace · \enspace '.join(r'\href{'+x+'}{'+esc(re.sub(r'^https?://(www\.)?','',x))+'}' for x in a.links[:3])+'}')
         second=False; sec=''
-        if not any(k=='b' for _,k,s in a.rows):raise ValueError('Missing employment')
+        if not any(k=='h2' for _,k,s in a.rows):raise ValueError('Missing CV sections')
         for page,k,s in a.rows:
             if page==2 and not second:
                 body.append(cmd('CPnext',name,label));second=True
@@ -141,16 +131,40 @@ def build(raw,lang,letter,level):
                 else:body.append(cmd('CPline',s))
         if not second:raise ValueError('Missing continuation section')
     size,leading,gap=([(12,18.6,1.16),(11,15,0.82),(10.3,13.8,0.68)] if letter else [(10.7,14.1,1.08),(10,12.4,0.83),(9.5,11.4,0.68)])[level]
-    return (ROOT/'cp470.tex').read_text().replace('@mode','1' if letter else '0').replace('@size',str(size)).replace('@lead',str(leading)).replace('@gap',str(gap)).replace('@footer',esc(title)).replace('@pages','1' if letter else '2').replace('%%BODY%%','\n'.join(body))
-def render446(raw,lang,letter,portrait):
+    return (ROOT/'cp470.tex').read_text().replace('trim=152bp 0bp 152bp 0bp,clip,height=33mm','width=26.4mm,height=33mm,keepaspectratio').replace('@mode','1' if letter else '0').replace('@size',str(size)).replace('@lead',str(leading)).replace('@gap',str(gap)).replace('@footer',esc(title)).replace('@pages','1' if letter else '2').replace('%%BODY%%','\n'.join(body))
+def attach_portrait(path, encoded):
+    # No filesystem fallback and no network access. Accept only the profile thumbnail.
+    import struct, zlib
+    data=base64.b64decode(encoded,validate=True)
+    if len(data)<45 or len(data)>270000 or data[:8]!=b'\x89PNG\r\n\x1a\n':
+        raise ValueError('Invalid portrait')
+    pos=8
+    while pos<len(data):
+        if pos+12>len(data):raise ValueError('Truncated portrait')
+        size=int.from_bytes(data[pos:pos+4],'big')
+        kind=data[pos+4:pos+8]
+        end=pos+8+size
+        if end+4>len(data) or zlib.crc32(data[pos+4:end])!=int.from_bytes(data[end:end+4],'big'):
+            raise ValueError('Invalid PNG chunk')
+        if pos==8:
+            if kind!=b'IHDR' or size!=13 or data[16:25]!=struct.pack('>IIB',240,300,8) or data[25] not in (2,6):
+                raise ValueError('Expected 240 by 300 profile thumbnail')
+        elif kind not in (b'IDAT',b'IEND',b'sRGB',b'pHYs',b'gAMA',b'cHRM'):
+            raise ValueError('Unexpected portrait metadata')
+        pos=end+4
+        if kind==b'IEND':break
+    if kind!=b'IEND' or pos!=len(data):raise ValueError('Invalid PNG ending')
+    (path/'portrait.png').write_bytes(data)
+
+def render446(raw,lang,letter,portrait,portrait_png=''):
     with tempfile.TemporaryDirectory() as d:
         path=Path(d)
         (path/'source').symlink_to(ROOT/'source',target_is_directory=True)
-        if not letter and portrait and (ROOT/'portrait470.png').is_file():
-            (path/'portrait.png').symlink_to(ROOT/'portrait470.png')
+        if not letter and portrait_png:
+            attach_portrait(path,portrait_png)
         for level in range(3):
             (path/'result.tex').write_text(build(raw,lang,letter,level))
-            proc=subprocess.run(['xelatex','-no-shell-escape','-halt-on-error','-interaction=nonstopmode','result.tex'],cwd=d,env={**os.environ,'openin_any':'p','openout_any':'p'},stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=42)
+            proc=subprocess.run(['xelatex','-no-shell-escape','-halt-on-error','-interaction=nonstopmode','result.tex'],cwd=d,env={**os.environ,'openin_any':'p','openout_any':'p'},stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=100)
             if proc.returncode:raise ValueError('XeLaTeX compilation failed')
             log=(path/'result.log').read_text(errors='replace')
             if 'Missing character:' in log:raise ValueError('Unsupported character')
@@ -168,7 +182,7 @@ def application446(packet:Packet,response:Response):
         for key in ('cv','letter'):
             raw=getattr(packet,key)
             if not raw:continue
-            try:result['documents'][key]=render446(raw,packet.language,key=='letter',packet.portrait)
+            try:result['documents'][key]=render446(raw,packet.language,key=='letter',packet.portrait,packet.portraitPng)
             except ValueError as exc:result['errors'][key]=str(exc)
             except (OSError,subprocess.TimeoutExpired):result['errors'][key]='Renderer unavailable or timed out'
     return result
@@ -184,5 +198,5 @@ def render474(packet:Request474,response:Response):
     docs,stats={},dict(hits=0,generated=0)
     if target!=packet.language:
         docs,stats=localize.documents(packet,target)
-        packet=Packet(requestId=packet.requestId,language=target,portrait=packet.portrait,**docs)
+        packet=Packet(requestId=packet.requestId,language=target,portrait=packet.portrait,portraitPng=packet.portraitPng,**docs)
     return dict(application446(packet,response),target=target,localized=docs,cache=stats)
