@@ -1,9 +1,0 @@
-services:
-  cv-renderer:
-    networks:
-      - n8n
-
-networks:
-  n8n:
-    external: true
-    name: n8n_default

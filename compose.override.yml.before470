@@ -1,0 +1,6 @@
+services:
+  cv-renderer:
+    volumes:
+      - ./pdf446.py:/app/pdf446.py:ro
+      - ./cp446.tex:/app/cp446.tex:ro
+    command: ["uvicorn", "pdf446:app", "--host", "0.0.0.0", "--port", "8090", "--no-access-log"]

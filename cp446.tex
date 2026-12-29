@@ -1,0 +1,26 @@
+\documentclass[11pt,a4paper]{source/awesome-cv/awesome-cv}
+\newlength{\CPunit}\setlength{\CPunit}{@gap pt}
+\input{source/custom-styles.tex}
+\geometry{left=18mm,right=18mm,top=16mm,bottom=20mm,footskip=10mm}
+\definecolor{cpInk}{HTML}{172F47}
+\definecolor{cpGreen}{HTML}{006D69}
+\definecolor{cpSoft}{HTML}{405B70}
+\definecolor{cpPale}{HTML}{A9C6C9}
+\newcommand{\CPspace}[1]{\par\vspace{#1\CPunit}}
+\newcommand{\CPtop}[3]{{\color{cpGreen}\fontsize{11}{14}\selectfont\bfseries #3\par}\vspace{6pt}{\fontsize{29}{34}\selectfont\bfseries #1\par}\vspace{4pt}{\color{cpSoft}\fontsize{10.5}{14}\selectfont #2\par}\vspace{10pt}{\color{cpGreen}\hrule height 1.6pt}\vspace{5pt}}
+\newcommand{\CPnext}[2]{\newpage{\bfseries\large #1}\hfill{\color{cpSoft}\small #2}\par\vspace{8pt}{\color{cpGreen}\hrule height 1.4pt}}
+\newcommand{\CPsummary}[1]{\vspace{7pt}#1\par}
+\newcommand{\CPsection}[1]{\CPspace{14}{\color{cpGreen}\fontsize{13}{16}\selectfont\bfseries #1\enspace\color{cpPale}\leaders\hrule height .55pt\hfill\kern0pt\par}\CPspace{4}}
+\newcommand{\CProle}[2]{\CPspace{7}{\bfseries #1}\hfill{\color{cpGreen}\fontsize{9.4}{12}\selectfont #2}\par}
+\newcommand{\CPorg}[1]{{\color{cpSoft}#1\par}}
+\newcommand{\CPbullet}[1]{\CPspace{3}\hangindent=12pt\hangafter=1\makebox[12pt][l]{\color{cpGreen}•}#1\par}
+\newcommand{\CPlead}[1]{\CPspace{3}{\bfseries #1\par}}
+\newcommand{\CPline}[1]{\CPspace{5}#1\par}
+\newcommand{\CPsubject}[2]{\CPspace{25}{\color{cpGreen}\bfseries #1\par}\CPspace{6}{\fontsize{17}{21}\selectfont\bfseries #2\par}\CPspace{12}}
+\newcommand{\CPletter}[1]{\CPspace{13}#1\par}
+\newcommand{\CPsign}[1]{\CPspace{12}#1\par}
+\begin{document}
+\headerfont\color{cpInk}\raggedright\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}\fontsize{@size}{@lead}\selectfont
+\pagestyle{fancy}\fancyhf{}\fancyfoot[L]{\headerfont\small\color{cpSoft}@footer}\fancyfoot[R]{\headerfont\small\color{cpGreen}\thepage\ / @pages}
+%%BODY%%
+\end{document}

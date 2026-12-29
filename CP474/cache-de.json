@@ -1,0 +1,961 @@
+{
+  "EXP1": {
+    "hash": "23b629f889b30c0fe2a0d1c9313e1c45cd01a3bed8de13744c2dee9704592ae0",
+    "de": {
+      "full": "Advanced Software Developer, Development Online, 1&1 Telecommunication SE, Karlsruhe, 1. November 2021 – 30. November 2025.",
+      "line": "Advanced Software Developer, Development Online · 1&1 Telecommunication SE, Karlsruhe | 11/2021 – 11/2025"
+    },
+    "short": "Advanced Software Developer, Development Online · 1&1 Telecommunication SE, Karlsruhe | 11/2021 – 11/2025"
+  },
+  "EXP2": {
+    "hash": "0ac6feb0c7f6da4b6d650f3876f1c011496fb6ebedcb74e223cd7b24e5e86812",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Entwickler betreut und mit mehreren Scrum-Teams zusammengearbeitet.",
+      "line": "Entwickler betreut und mit mehreren Scrum-Teams zusammengearbeitet."
+    }
+  },
+  "EXP3": {
+    "hash": "bc5d88fdce764da883d0c3272a97b008e4a24b579af42f1717578cc5593f7315",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Projekte und Kampagnen eigenständig geplant und umgesetzt, die technische Leitung übernommen und Jira-Stories und Tickets erstellt.",
+      "line": "Projekte und Kampagnen eigenständig geplant und umgesetzt, die technische Leitung übernommen und Jira-Stories und Tickets erstellt."
+    }
+  },
+  "EXP4": {
+    "hash": "9398ebeae86c11644a77ae6c9a6faca1228d2e0d7d87645db8047739d25fbce6",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Software gewartet, Fehler behoben und die Vorgaben für eine sichere Softwareentwicklung (SSDLC) sowie Programmierrichtlinien eingehalten.",
+      "line": "Software gewartet, Fehler behoben und die Vorgaben für eine sichere Softwareentwicklung (SSDLC) sowie Programmierrichtlinien eingehalten."
+    }
+  },
+  "EXP5": {
+    "hash": "090cc048c625e1d20688fe3f702549424686100d0ed29d741ec11600b07b9e97",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Objektorientierte Analyse und objektorientiertes Design durchgeführt.",
+      "line": "Objektorientierte Analyse und objektorientiertes Design durchgeführt."
+    }
+  },
+  "EXP6": {
+    "hash": "b4681441f8e4cfb36e6b02889a3ee25a79f27f4247f9c22e32dfc7c4f4b1d6de",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Die Softwarekomponente zur Preisdarstellung verantwortet.",
+      "line": "Die Softwarekomponente zur Preisdarstellung verantwortet."
+    }
+  },
+  "EXP7": {
+    "hash": "2f8565cad409f236cc7fd7eead7ec5bb8183ad3b1d6eaa2874c14e1d70505a1b",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Microservices für die Telekommunikation mit Java, Spring WebFlux und REST-APIs entwickelt.",
+      "line": "Microservices für die Telekommunikation mit Java, Spring WebFlux und REST-APIs entwickelt."
+    }
+  },
+  "EXP8": {
+    "hash": "20d0f060721162854d0f55ad98e422e7af87d5916b22e5eeb19ef44855018819",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Micro-Frontends mit React und FreeMarker entwickelt und integriert.",
+      "line": "Micro-Frontends mit React und FreeMarker entwickelt und integriert."
+    }
+  },
+  "EXP9": {
+    "hash": "75e79a22d0085827302f901dd2cc24bc6f8019d2158b844e08cda06568d3742f",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Code-Reviews durchgeführt und technisches Wissen im Team weitergegeben.",
+      "line": "Code-Reviews durchgeführt und technisches Wissen im Team weitergegeben."
+    }
+  },
+  "EJ1": {
+    "hash": "d28027ae6e04b0a820433ea6d6fd0b1afbbea6c76206434b5aee54db9a23be45",
+    "de": {
+      "full": "Freiberuflicher Softwareentwickler über Javaji Softech GmbH, Einsatz bei 1&1 Telecommunication SE, Karlsruhe, Mai 2019 – Oktober 2021.",
+      "line": "Freiberuflicher Softwareentwickler über Javaji Softech GmbH · Einsatz bei 1&1 Telecommunication SE, Karlsruhe | 05/2019 – 10/2021"
+    },
+    "short": "Freelance Software Developer via Javaji Softech GmbH · Assignment at 1&1 Telecommunication SE, Karlsruhe | 05/2019 – 10/2021"
+  },
+  "EJ2": {
+    "hash": "471f3736215ba09c6762db3f962a274c8b123606ef397b7967e4ad7380194366",
+    "de": {
+      "full": "Einsatz über Javaji bei 1&1 (2019–2021) — Skalierbare DSL-Kundenplattform mit Spring Boot, REST-APIs und Pustefix entwickelt.",
+      "line": "Skalierbare DSL-Kundenplattform mit Spring Boot, REST-APIs und Pustefix entwickelt."
+    }
+  },
+  "EJ3": {
+    "hash": "057ba429afee17a64153f31e91be371a128960c3910b69cb22da8d976a13e479",
+    "de": {
+      "full": "Einsatz über Javaji bei 1&1 (2019–2021) — Broadband Availability Service mit Java, Spring Boot, REST und Swagger modernisiert.",
+      "line": "Broadband Availability Service mit Java, Spring Boot, REST und Swagger modernisiert."
+    }
+  },
+  "EJ4": {
+    "hash": "53f8d6d3b9c445235dd14e80244b40fe348e91715c9998885200b70a087c84f8",
+    "de": {
+      "full": "Einsatz über Javaji bei 1&1 (2019–2021) — Die Antwortzeiten der API des Broadband Availability Service um 30 % reduziert.",
+      "line": "Die Antwortzeiten der API des Broadband Availability Service um 30 % reduziert."
+    }
+  },
+  "EJ5": {
+    "hash": "6f9efab82a6558653cd2552eeb998f007e0d966cf1891bde03a06f9a494280c2",
+    "de": {
+      "full": "Einsatz über Javaji bei 1&1 (2019–2021) — Ein Diagnosewerkzeug zur Untersuchung und Behebung von Integrationsproblemen konzipiert und entwickelt.",
+      "line": "Ein Diagnosewerkzeug zur Untersuchung und Behebung von Integrationsproblemen konzipiert und entwickelt."
+    }
+  },
+  "EJ6": {
+    "hash": "1423f47de93eff1e08f524029667c39c86a531fa8fd2a4486a64b2f1367932a5",
+    "de": {
+      "full": "Einsatz über Javaji bei 1&1 (2019–2021) — Unit- und Integrationstests mit JUnit, Mockito und Cucumber automatisiert.",
+      "line": "Unit- und Integrationstests mit JUnit, Mockito und Cucumber automatisiert."
+    }
+  },
+  "EJ7": {
+    "hash": "009ee184b8c7750c2fd6b0f02f8eea34d584a0154daad73f1ab05dd0c6a49a75",
+    "de": {
+      "full": "Einsatz über Javaji bei 1&1 (2019–2021) — CI-Pipelines mit Jenkins, JaCoCo und SonarQube verbessert.",
+      "line": "CI-Pipelines mit Jenkins, JaCoCo und SonarQube verbessert."
+    }
+  },
+  "EF1": {
+    "hash": "11077d17ca50ab2d6c8ee05533f67c4724c28d618c709edcd9645bf319c2365d",
+    "de": {
+      "full": "Softwareentwickler, Friedmann Elektrotechnik GmbH, Ottersweier, 14. November 2012 – 30. April 2019.",
+      "line": "Software Developer · Friedmann Elektrotechnik GmbH, Ottersweier | 11/2012 – 04/2019"
+    },
+    "short": "Software Developer · Friedmann Elektrotechnik GmbH, Ottersweier | 11/2012 – 04/2019"
+  },
+  "EF2": {
+    "hash": "4b9a5d0388d6f8ce39d62911165fa2ba0a35388db267dcea795218e26fc77bc1",
+    "de": {
+      "full": "Friedmann Elektrotechnik — Webbasierte Visualisierungssoftware für Automatisierungsprojekte mit Java und JavaScript entwickelt.",
+      "line": "Webbasierte Visualisierungssoftware für Automatisierungsprojekte mit Java und JavaScript entwickelt."
+    }
+  },
+  "EF3": {
+    "hash": "d0630ba2feedc2196e5365f2b31d0869a0df910909f6bb8b4780f8c04469311d",
+    "de": {
+      "full": "Friedmann Elektrotechnik — Linux- und Windows-Betriebssysteme installiert und konfiguriert.",
+      "line": "Linux- und Windows-Betriebssysteme installiert und konfiguriert."
+    }
+  },
+  "EF4": {
+    "hash": "25ed23c6da18194ecc6048de4a15ca84a56e0ce382da9d8dfa12664078abe437",
+    "de": {
+      "full": "Friedmann Elektrotechnik — Systeme für die Echtzeitkommunikation mit speicherprogrammierbaren Steuerungen (SPS) in Java mit Multithreading entwickelt.",
+      "line": "Systeme für die Echtzeitkommunikation mit speicherprogrammierbaren Steuerungen (SPS) in Java mit Multithreading entwickelt."
+    }
+  },
+  "EF5": {
+    "hash": "53799c6214f685bc2c2f8909e432ed0d9e1bb6151246f77572d6c20220a4c112",
+    "de": {
+      "full": "Friedmann Elektrotechnik — Eine Plattform für Gebäudeautomation mit J2EE, Servlets, Hibernate und PostgreSQL konzipiert und entwickelt.",
+      "line": "Eine Plattform für Gebäudeautomation mit J2EE, Servlets, Hibernate und PostgreSQL konzipiert und entwickelt."
+    }
+  },
+  "EF6": {
+    "hash": "4f44020273a74d24c184c5e375e224aef76457fe770e9645055ce78643027e45",
+    "de": {
+      "full": "Friedmann Elektrotechnik — Linux-Server, Tomcat, Apache, Jenkins und LDAP administriert.",
+      "line": "Linux-Server, Tomcat, Apache, Jenkins und LDAP administriert."
+    }
+  },
+  "EF7": {
+    "hash": "f23d74ccfca83e5e54f0e0ccb97d0732e89beb227d8aaafe5a28fc0a05270e6d",
+    "de": {
+      "full": "Friedmann Elektrotechnik — Android-Anwendungen zur mobilen Steuerung von Gebäudeautomationssystemen entwickelt.",
+      "line": "Android-Anwendungen zur mobilen Steuerung von Gebäudeautomationssystemen entwickelt."
+    }
+  },
+  "EN1": {
+    "hash": "028ef9434d37c317ccb95e71ea49b4acfee22a80842cee4f3e8791b08c9aa941",
+    "de": {
+      "full": "Softwareentwickler bei verschiedenen Unternehmen in Kathmandu, Nepal, Mai 2005 – August 2010. Desktop-, Web- und Devisenhandelsanwendungen mit C++, C#, ASP.NET und Microsoft SQL Server entwickelt.",
+      "line": "Softwareentwickler bei verschiedenen Unternehmen in Kathmandu, Nepal, Mai 2005 – August 2010. Desktop-, Web- und Devisenhandelsanwendungen mit C++, C#, ASP.NET und Microsoft SQL Server entwickelt."
+    }
+  },
+  "P1": {
+    "hash": "98289b6384fb4d19b085fd402eea9c89d8d92236b1375abcb1d4d2824e7769cb",
+    "de": {
+      "full": "Eigenständige Softwareentwicklung und berufliche Weiterbildung seit Dezember 2025.",
+      "line": "Seit 12/2025 · Eigenständige Softwareentwicklung und berufliche Weiterbildung"
+    },
+    "short": "Since 12/2025 · Independent software development and professional training"
+  },
+  "P2": {
+    "hash": "c9b191e3223c1e5bc3336ac4487c0e81b6b440152a56138cfe923d81b6033ebb",
+    "de": {
+      "full": "Full-Stack-Anwendungen mit Java 17/21, Spring Boot 3, Spring AI, Spring Security (JWT) und PostgreSQL konzipiert und entwickelt.",
+      "line": "Full-Stack-Anwendungen mit Java 17/21, Spring Boot 3, Spring AI, Spring Security (JWT) und PostgreSQL konzipiert und entwickelt."
+    }
+  },
+  "P3": {
+    "hash": "382e04d471117713b58897cfb19e232b98f2d710a20d3b57f34d5f8c330552c1",
+    "de": {
+      "full": "Einen interaktiven Sprachtrainer für Deutsch auf Niveau B2 entwickelt und bereitgestellt.",
+      "line": "Einen interaktiven Sprachtrainer für Deutsch auf Niveau B2 entwickelt und bereitgestellt."
+    }
+  },
+  "P4": {
+    "hash": "14dc8b1b7c73f751439595476a836a0622a7fdd79287f8f96c034454f382dcf8",
+    "de": {
+      "full": "Eine Anwendung zur Verwaltung von Bewerbungen entwickelt und bereitgestellt.",
+      "line": "Eine Anwendung zur Verwaltung von Bewerbungen entwickelt und bereitgestellt."
+    }
+  },
+  "P5": {
+    "hash": "32bebb33b02dd6c09b1c9cdecdd0baaebfd840a2eabc724f7ce2898fc72b7ccb",
+    "de": {
+      "full": "Eine Arduino-Sensoranwendung mit FastAPI, MongoDB und Echtzeitvisualisierung über WebSockets entwickelt.",
+      "line": "Eine Arduino-Sensoranwendung mit FastAPI, MongoDB und Echtzeitvisualisierung über WebSockets entwickelt."
+    }
+  },
+  "P6": {
+    "hash": "f6e159900c4691e3a796cafdba545d0940ec9e9242775a08eb1a6cbb9b5dfcb3",
+    "de": {
+      "full": "Ein eigenes Testlabor mit Docker, Kubernetes, CI/CD-Pipelines und Reverse Proxys aufgebaut, abgesichert und automatisiert.",
+      "line": "Ein eigenes Testlabor mit Docker, Kubernetes, CI/CD-Pipelines und Reverse Proxys aufgebaut, abgesichert und automatisiert."
+    }
+  },
+  "EDU1": {
+    "hash": "802a2c32de3459a1ec1bd76c4500d6f95bb09c629d7147a1aa14d714e4c0ef66",
+    "de": {
+      "full": "Master of Science in Informatik, Universität Uppsala, Schweden, 120 Leistungspunkte.",
+      "line": "Master in Informatik · Universität Uppsala, Schweden"
+    },
+    "short": "Master in Computer Science · Uppsala University, Sweden"
+  },
+  "EDU2": {
+    "hash": "ac6846ba4969fa952ddc5bcea978b43a303cf3b473c08c24be0b1e9be174f5e8",
+    "de": {
+      "full": "Masterarbeit an der Universität Uppsala – „Stitching of X-Ray Images“ (Zusammenfügen von Röntgenbildern).",
+      "line": "Masterarbeit an der Universität Uppsala – „Stitching of X-Ray Images“ (Zusammenfügen von Röntgenbildern)."
+    }
+  },
+  "EDU3": {
+    "hash": "b190215e6f6770bf82ca73f5954fac37cd9ba3325c1a2cfc84f2970978026732",
+    "de": {
+      "full": "Studium an der Universität Uppsala von August 2010 bis November 2012.",
+      "line": "08/2010 – 11/2012"
+    },
+    "short": "08/2010 – 11/2012"
+  },
+  "DM1": {
+    "hash": "3389f6dbda3f20b752b93171e733cdc2c0da1c92e454e7d87b2162c346eca3c8",
+    "de": {
+      "full": "Masterstudium in Uppsala – Vertiefende Informatikstudien in Schweden (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Vertiefende Informatikstudien in Schweden (5 Leistungspunkte)."
+    }
+  },
+  "DM2": {
+    "hash": "5eba1b80eab8930806574dd96ebd9bb22ff1f8ed0e76bc3704e664d581768707",
+    "de": {
+      "full": "Masterstudium in Uppsala – Objektorientierter Entwurf (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Objektorientierter Entwurf (5 Leistungspunkte)."
+    }
+  },
+  "DM3": {
+    "hash": "cbce30da1c5c501f95ae207ebd244895d2a45c02b5e5ec2b78036cfa9aec0566",
+    "de": {
+      "full": "Masterstudium in Uppsala – Künstliche Intelligenz (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Künstliche Intelligenz (5 Leistungspunkte)."
+    }
+  },
+  "DM4": {
+    "hash": "87caae06e707b4f8d75d04c8fe4bd177b8f82746ad90faf049a5ed5614c94981",
+    "de": {
+      "full": "Masterstudium in Uppsala – Mensch-Computer-Interaktion (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Mensch-Computer-Interaktion (5 Leistungspunkte)."
+    }
+  },
+  "DM5": {
+    "hash": "ebfe1b2040d4ca073ffb0f8e553204af33426a9aac7d4de92b33a87a1cb0ce35",
+    "de": {
+      "full": "Masterstudium in Uppsala – Medizinische Informatik (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Medizinische Informatik (5 Leistungspunkte)."
+    }
+  },
+  "DM6": {
+    "hash": "b85094fe621bf5fcd3040dcab2f9df3b5b57526604de3ffe19ffeac317c909e6",
+    "de": {
+      "full": "Masterstudium in Uppsala – Optimierung (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Optimierung (5 Leistungspunkte)."
+    }
+  },
+  "DM7": {
+    "hash": "d10eed361e264cbf29a04ce79edf602a23c53a41a10dfdca5dd806169e4cf920",
+    "de": {
+      "full": "Masterstudium in Uppsala – Computergestützte Bildanalyse I (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Computergestützte Bildanalyse I (5 Leistungspunkte)."
+    }
+  },
+  "DM8": {
+    "hash": "b436de6658098ca3d3a9c1cc893f79af47677e0613495113c61963edb79bccef",
+    "de": {
+      "full": "Masterstudium in Uppsala – Programmierung von Benutzeroberflächen I (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Programmierung von Benutzeroberflächen I (5 Leistungspunkte)."
+    }
+  },
+  "DM9": {
+    "hash": "a55f8ca4451e85cc30afe40bfbca69911479aa0751f51604e9d9462fbca399cb",
+    "de": {
+      "full": "Masterstudium in Uppsala – Maschinelles Lernen (10 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Maschinelles Lernen (10 Leistungspunkte)."
+    }
+  },
+  "DM10": {
+    "hash": "5f84c2f9d9669b446a4346791683bc65bcb8cb0b19afbcc5b432643d38e65c44",
+    "de": {
+      "full": "Masterstudium in Uppsala – Softwarearchitektur mit Java (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Softwarearchitektur mit Java (5 Leistungspunkte)."
+    }
+  },
+  "DM11": {
+    "hash": "4280cd31d7e7c2c954d86fc27ae5d2e93e68dd38ee18b55f41313eb6daf30f14",
+    "de": {
+      "full": "Masterstudium in Uppsala – Programmierung von Benutzeroberflächen II (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Programmierung von Benutzeroberflächen II (5 Leistungspunkte)."
+    }
+  },
+  "DM12": {
+    "hash": "7661b8be329c9ea4c563238a7853b102f57804f537e7f7c5ac0b72fc66e90741",
+    "de": {
+      "full": "Masterstudium in Uppsala – Kryptologie (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Kryptologie (5 Leistungspunkte)."
+    }
+  },
+  "DM13": {
+    "hash": "0e39f88ce76cded3b1bbc7c1f778fae082af30946c63d6c3f7f3c2836ec3cbb7",
+    "de": {
+      "full": "Masterstudium in Uppsala – Funktionale Programmierung I (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Funktionale Programmierung I (5 Leistungspunkte)."
+    }
+  },
+  "DM14": {
+    "hash": "6b1593a4c0bbe3ee57e7df336059c1cd4cbd0a19917ee0f71f2d576368f5b294",
+    "de": {
+      "full": "Masterstudium in Uppsala – Data Mining I (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Data Mining I (5 Leistungspunkte)."
+    }
+  },
+  "DM15": {
+    "hash": "f3574546064e656ffa6d58421bac21c49313fe130dc0d24fbce45efbdc2d14f9",
+    "de": {
+      "full": "Masterstudium in Uppsala – Computergestützte Bildanalyse II (10 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Computergestützte Bildanalyse II (10 Leistungspunkte)."
+    }
+  },
+  "DM16": {
+    "hash": "456b25a0323cfc4b29b6479f1326a951506bbe29968baca74c2f64b2b76259b5",
+    "de": {
+      "full": "Masterstudium in Uppsala – Fortgeschrittene funktionale Programmierung (5 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Fortgeschrittene funktionale Programmierung (5 Leistungspunkte)."
+    }
+  },
+  "DM17": {
+    "hash": "9f584c9824bad1cb8041e48749e76272bd32b0733d50b530e9daee3559b1b2a2",
+    "de": {
+      "full": "Masterstudium in Uppsala – Abschlussprojekt E in Informatik (30 Leistungspunkte).",
+      "line": "Masterstudium in Uppsala – Abschlussprojekt E in Informatik (30 Leistungspunkte)."
+    }
+  },
+  "DB1": {
+    "hash": "46d15294a4482a4a45c33b25f4aa1c29109b7f6022d44c68a13c54b037db21d8",
+    "de": {
+      "full": "Bachelorabschluss in Computer Engineering an der Tribhuvan University, Pulchowk Campus, Nepal. Abschlussprüfung 2005 bestanden.",
+      "line": "Bachelor in Computer Engineering · Tribhuvan University, Pulchowk Campus, Nepal"
+    },
+    "short": "Bachelor in Computer Engineering · Tribhuvan University, Pulchowk Campus, Nepal"
+  },
+  "DB2": {
+    "hash": "29fcac131cd7feb36472d82746219d3faf1ff82cffa1bd9416853350f8ee4605",
+    "de": {
+      "full": "Bachelorabschluss an der Tribhuvan University mit dem Ergebnis „First Division“ (77,78 %).",
+      "line": "Bachelorabschluss an der Tribhuvan University mit dem Ergebnis „First Division“ (77,78 %)."
+    }
+  },
+  "DB3": {
+    "hash": "abd1dee0893b0fd414498caaa6175798a73185a02e479d0e68da7c56e07f1784",
+    "de": {
+      "full": "Das Bachelorstudium umfasste Künstliche Intelligenz sowie Bildverarbeitung und Mustererkennung, jeweils mit praktischen Übungen.",
+      "line": "Das Bachelorstudium umfasste Künstliche Intelligenz sowie Bildverarbeitung und Mustererkennung, jeweils mit praktischen Übungen."
+    }
+  },
+  "DB4": {
+    "hash": "c1403e6bf5ee87342ff533b3f77548dc9aed643f66deb71b4fd69b243b9cb1bc",
+    "de": {
+      "full": "Zu den Fächern im Bachelorstudium gehörten Rechnernetze, Software Engineering, digitale Signalverarbeitung sowie Simulation und Modellierung.",
+      "line": "Zu den Fächern im Bachelorstudium gehörten Rechnernetze, Software Engineering, digitale Signalverarbeitung sowie Simulation und Modellierung."
+    }
+  },
+  "DB5": {
+    "hash": "59060755d1572a7bb7d20b1da42499c76cb46b90f843f69b3d8e66c81ac0a6c0",
+    "de": {
+      "full": "Bachelorarbeit – „Face Recognition System – Computer Vision for Security“ (Gesichtserkennung für Sicherheitsanwendungen).",
+      "line": "Bachelorarbeit – „Face Recognition System – Computer Vision for Security“ (Gesichtserkennung für Sicherheitsanwendungen)."
+    }
+  },
+  "DB6": {
+    "hash": "7e89beea9eb7b7b474eb4a78b9f1e385a84f50716c83b3fd14849b7c5d360519",
+    "de": {
+      "full": "Studium an der Tribhuvan University von August 2001 bis November 2005.",
+      "line": "08/2001 – 11/2005"
+    },
+    "short": "08/2001 – 11/2005"
+  },
+  "CERT1": {
+    "hash": "f02a2b1e336933deeeca0cb202be29f16b582788ba5535bd2cdb5d9c74697fa4",
+    "de": {
+      "full": "AWS Certified Solutions Architect – Associate, ausgestellt am 06.12.2026, gültig bis 06.12.2029.",
+      "line": "AWS Certified Solutions Architect – Associate · 12/2026 – 12/2029"
+    },
+    "short": "AWS Certified Solutions Architect – Associate · 12/2026 – 12/2029"
+  },
+  "CERT2": {
+    "hash": "80a808b5f1466a9685e37d97a4eb8eff167bf32cb4c9335763af517c88d02ff3",
+    "de": {
+      "full": "AWS Certified Cloud Practitioner, ausgestellt am 15.09.2026, gültig bis 15.09.2029.",
+      "line": "AWS Certified Cloud Practitioner · 09/2026 – 09/2029"
+    },
+    "short": "AWS Certified Cloud Practitioner · 09/2026 – 09/2029"
+  },
+  "CERT3": {
+    "hash": "a9e8f96939f9ec8baf2f93f5980d9193d30516f12c6a8c7c38f0bfc5ca689d0e",
+    "de": {
+      "full": "Vaadin 7 Certified Developer, 18. Dezember 2016.",
+      "line": "Vaadin 7 Certified Developer · 12/2016"
+    },
+    "short": "Vaadin 7 Certified Developer · 12/2016"
+  },
+  "CERT4": {
+    "hash": "ab491bb02bc2455e30d2e42d83732131a1663cfa337a7c4c72405ce4e0b5b148",
+    "de": {
+      "full": "COMCAVE.COLLEGE, Qualifizierung Netzwerktechnologie (modular), 18. August – 12. November 2026, Gesamtnote 1,7.",
+      "line": "Qualifizierung Netzwerktechnologie (modular) · COMCAVE.COLLEGE · 08/2026 – 11/2026"
+    },
+    "short": "Network technology training (modular) · COMCAVE.COLLEGE · 08/2026 – 11/2026"
+  },
+  "CERT5": {
+    "hash": "feea86e1447c473c0747b10e07ef894ae3856a28a1466d44869b8865137b21bf",
+    "de": {
+      "full": "COMCAVE.COLLEGE, Weiterbildungsmodul AI Engineering – KI-Agenten und Workflow-Automatisierung, 210 Unterrichtseinheiten, Note 1,3, November 2026.",
+      "line": "AI Engineering · KI-Agenten und Workflow-Automatisierung · COMCAVE.COLLEGE · 11/2026"
+    },
+    "short": "AI Engineering · AI Agents and Workflow Automation · COMCAVE.COLLEGE · 11/2026"
+  },
+  "CERT6": {
+    "hash": "8459281a282c576f99039b355bdcecc62b8553c245eab10ee7bcca7c6dc66638",
+    "de": {
+      "full": "Das KI-Modul bei COMCAVE.COLLEGE umfasste praktische Übungen mit Power Automate und ein Projekt zur Entwicklung eines KI-gestützten Workflows.",
+      "line": "Power Automate und KI-gestützte Workflows · COMCAVE.COLLEGE (Praxisprojekt)"
+    },
+    "short": "Power Automate and AI-assisted workflows · COMCAVE.COLLEGE (practical project)"
+  },
+  "CERT7": {
+    "hash": "842ff0636bad0fd050d7766759e8d87a9882d5282507fee2f97f31022f001e40",
+    "de": {
+      "full": "COMCAVE.COLLEGE, Schulungen zu AWS Cloud Practitioner und AWS Solutions Architect Associate mit jeweils 210 Unterrichtseinheiten.",
+      "line": "AWS Cloud Practitioner und Solutions Architect Associate · COMCAVE.COLLEGE · je 210 UE"
+    },
+    "short": "AWS Cloud Practitioner and Solutions Architect Associate training · COMCAVE.COLLEGE · 210 units each"
+  },
+  "CERT8": {
+    "hash": "c177ec230b1f227ab9cf8e000167bffe6ed5ce8ce5cb9232f9cb19ebdb89821a",
+    "de": {
+      "full": "Generative AI Mastermind, Outskill, Januar 2026.",
+      "line": "Generative AI Mastermind · Outskill · 01/2026"
+    },
+    "short": "Generative AI Mastermind · Outskill · 01/2026"
+  },
+  "CERT9": {
+    "hash": "c4556a56da07f6b0d6b583d5fece071f3120b84babf7880c807149bbfac192f5",
+    "de": {
+      "full": "Functional Programming Principles in Scala, Martin Odersky, November 2017.",
+      "line": "Functional Programming Principles in Scala · Martin Odersky · 11/2017"
+    },
+    "short": "Functional Programming Principles in Scala · Martin Odersky · 11/2017"
+  },
+  "LANG1": {
+    "hash": "fc5bbabcbd62e42af4f1d920f6147fb116a44884e4ef852d81a6022ed06b5651",
+    "de": {
+      "full": "Deutsch auf Niveau B2, Deutsch-Test für den Beruf B2 am 27. Juni 2026 bestanden.",
+      "line": "Deutsch · B2, Deutsch-Test für den Beruf B2 bestanden (06/2026)"
+    },
+    "short": "German · B2, Deutsch-Test für den Beruf B2 passed (06/2026)"
+  },
+  "LANG2": {
+    "hash": "4f9e2b742c92433afe5ea446bb5dbd62e550c32109e412c6311ae4232ba8b890",
+    "de": {
+      "full": "Englisch fließend in Wort und Schrift.",
+      "line": "Englisch · fließend in Wort und Schrift"
+    },
+    "short": "English · fluent in speaking and writing"
+  },
+  "LANG3": {
+    "hash": "79b3d0a45fba0d21feb7d79fd5c728502abfcfd64781c5077876b0be45db66b0",
+    "de": {
+      "full": "Nepali als Muttersprache.",
+      "line": "Nepali · Muttersprache"
+    },
+    "short": "Nepali · native language"
+  },
+  "LANG4": {
+    "hash": "52615f76b43ced29ba1cf448c36cfa8bcfbd549d7675ebf60bc60c7376ac1d97",
+    "de": {
+      "full": "Hindi fließend.",
+      "line": "Hindi · fließend"
+    },
+    "short": "Hindi · fluent"
+  },
+  "S1": {
+    "hash": "61cb21feb26ee1c3c13491a284da53ee85c0fd0a5f23de133fb431af2e927a3b",
+    "de": {
+      "full": "Java 17/21, Spring Boot 3, Spring WebFlux, Spring Security, Hibernate/JPA",
+      "line": "Java 17/21, Spring Boot 3, Spring WebFlux, Spring Security, Hibernate/JPA"
+    }
+  },
+  "S2": {
+    "hash": "c614697049e526c68118bc1d43a205d6dca38e250d0bb153d95753afac774934",
+    "de": {
+      "full": "Microservices, REST-APIs, ereignisgesteuerte Architektur, OAuth 2.0, JWT",
+      "line": "Microservices, REST-APIs, ereignisgesteuerte Architektur, OAuth 2.0, JWT"
+    }
+  },
+  "S3": {
+    "hash": "e7cf103b0c5cbb540ab4b1b5b48dd9e0617ca3a40d52d39b95e54416faf0bf30",
+    "de": {
+      "full": "Apache Kafka, RabbitMQ, WebSockets",
+      "line": "Apache Kafka, RabbitMQ, WebSockets"
+    }
+  },
+  "S4": {
+    "hash": "8d6f25745c612bd24d814b9206f8765cea384a1c5c4687783e3c9c91d303b378",
+    "de": {
+      "full": "PostgreSQL, MySQL, MongoDB, Oracle Database, Redis",
+      "line": "PostgreSQL, MySQL, MongoDB, Oracle Database, Redis"
+    }
+  },
+  "S5": {
+    "hash": "ca88b9c120aa348b76768bfb0e4314dd514d7a9c5d316da55851c8808562568a",
+    "de": {
+      "full": "JUnit 5, Mockito, Testcontainers, Cucumber, SonarQube, JaCoCo",
+      "line": "JUnit 5, Mockito, Testcontainers, Cucumber, SonarQube, JaCoCo"
+    }
+  },
+  "S6": {
+    "hash": "857a4b1a870dae9ce65bcec989c4133e3ce1fae071febe9ead5d568102563474",
+    "de": {
+      "full": "Maven, Gradle, Git",
+      "line": "Maven, Gradle, Git"
+    }
+  },
+  "S7": {
+    "hash": "6e01941b17cc7e87704ebd448681e7b76da1081036f48de88314c2d324a507e4",
+    "de": {
+      "full": "Docker, Kubernetes, Helm, Jenkins, Ansible, Linux, Nginx",
+      "line": "Docker, Kubernetes, Helm, Jenkins, Ansible, Linux, Nginx"
+    }
+  },
+  "S8": {
+    "hash": "2d2c6b8dcba2856cadf6afd169158b5efcf28fcf1b977d651248d1bdcfbdaf25",
+    "de": {
+      "full": "AWS, Oracle Cloud (OCI), Terraform, AWS CloudFormation",
+      "line": "AWS, Oracle Cloud (OCI), Terraform, AWS CloudFormation"
+    }
+  },
+  "S9": {
+    "hash": "c2e943a9c98d306d5019103649a3cdeee2d10268b870619e85096b469f13f794",
+    "de": {
+      "full": "React, TypeScript, JavaScript, FreeMarker",
+      "line": "React, TypeScript, JavaScript, FreeMarker"
+    }
+  },
+  "S10": {
+    "hash": "f96a64096c17c732a4778ec775b261576bf996231f5c2685cb6dc4e16ecfc12a",
+    "de": {
+      "full": "Spring AI, Python, FastAPI, Scala, C++, C#",
+      "line": "Spring AI, Python, FastAPI, Scala, C++, C#"
+    }
+  },
+  "AI1": {
+    "hash": "2474e484e4b3cdea3ff1b8ec187168bbab1b8be28952f74083b4644eec40bb69",
+    "de": {
+      "full": "Quantisierte GGUF-Modelle mit llama.cpp und Docker auf einem OCI-ARM64-Server mit 4 CPU-Kernen und 24 GB RAM bereitgestellt.",
+      "line": "Quantisierte GGUF-Modelle mit llama.cpp und Docker auf einem OCI-ARM64-Server bereitgestellt."
+    },
+    "short": "Deployed quantized GGUF models with llama.cpp and Docker on an OCI ARM64 host."
+  },
+  "AI2": {
+    "hash": "e947f9f8847e5b140b8c5a9f9d93a6d0362e5f5db7969852defc6fd9774febc9",
+    "de": {
+      "full": "n8n-Workflows für den Stellenabgleich und die Erstellung von Anschreiben mit lokalen und gehosteten Sprachmodellen entwickelt.",
+      "line": "n8n-Workflows für den Stellenabgleich und die Erstellung von Anschreiben mit lokalen und gehosteten Sprachmodellen entwickelt."
+    }
+  },
+  "DEV1": {
+    "hash": "461243ffb9928df38af4e5a8780be994752681efa4b6f0e0d851b3e480fad318",
+    "de": {
+      "full": "Die Bereitstellung von OCI-Infrastruktur mit Terraform automatisiert.",
+      "line": "Die Bereitstellung von OCI-Infrastruktur mit Terraform automatisiert."
+    }
+  },
+  "JAVA1": {
+    "hash": "f61d79e1132d1cf124eb017751f80eed2b5596fd857800100a1dae30edc6428c",
+    "de": {
+      "full": "Eine Webanwendung zur Stellenverwaltung mit Spring Boot, React, PostgreSQL und Flyway entwickelt.",
+      "line": "Eine Webanwendung zur Stellenverwaltung mit Spring Boot, React, PostgreSQL und Flyway entwickelt."
+    }
+  },
+  "EPRO1": {
+    "hash": "fc7f124b380402471912e736330f06781245aaffbf19b40ab5fdf3a64c3093b5",
+    "de": {
+      "full": "Softwareentwickler, PROTEC GmbH & Co. KG, 23. Januar – 31. Juli 2012, 40 Stunden pro Woche im Rahmen der Masterarbeit an der Universität Uppsala.",
+      "line": "Software Developer · PROTEC GmbH & Co. KG | 01/2012 – 07/2012 · Masterarbeit an der Universität Uppsala, 40 Stunden pro Woche"
+    },
+    "short": "Software Developer · PROTEC GmbH & Co. KG | 01/2012 – 07/2012 · Uppsala University MSc thesis, 40 hours per week"
+  },
+  "EPRO2": {
+    "hash": "4b5dcbc7416927f200c4c18d0e452b989f78c8891a11cd2c49d58414077399b3",
+    "de": {
+      "full": "PROTEC GmbH & Co. KG — Im Rahmen der Masterarbeit mehrere Verfahren zum Zusammenfügen von Röntgenbildern erforscht, entwickelt und bewertet.",
+      "line": "Im Rahmen der Masterarbeit mehrere Verfahren zum Zusammenfügen von Röntgenbildern erforscht, entwickelt und bewertet."
+    }
+  },
+  "EPRO3": {
+    "hash": "591bae0ca04d5fd96853d5c2183fb270026f64996f1d6ef822a17dfbbe4c1501",
+    "de": {
+      "full": "PROTEC GmbH & Co. KG — Die Aufnahme von Röntgenbildern unter verschiedenen Belichtungsbedingungen getestet.",
+      "line": "Die Aufnahme von Röntgenbildern unter verschiedenen Belichtungsbedingungen getestet."
+    }
+  },
+  "EPRO4": {
+    "hash": "ab52f96427333f5dca0133af437d1252cd180d9b93503e369316305125d12c17",
+    "de": {
+      "full": "PROTEC GmbH & Co. KG — Die Teamleitung der Softwareentwicklung hob meine Kenntnisse in MATLAB, C++ und C# hervor.",
+      "line": "Die Teamleitung der Softwareentwicklung hob meine Kenntnisse in MATLAB, C++ und C# hervor."
+    }
+  },
+  "EDW1": {
+    "hash": "e879ec0fe1f6ff46878608b97dad79967d93caafce30b18c39a89cee41d8d339",
+    "de": {
+      "full": "Senior Software Engineer, DeerWalk Nepal Pvt. Ltd., 13. Dezember 2009 – 2. August 2010.",
+      "line": "Senior Software Engineer · DeerWalk Nepal Pvt. Ltd. | 12/2009 – 08/2010"
+    },
+    "short": "Senior Software Engineer · DeerWalk Nepal Pvt. Ltd. | 12/2009 – 08/2010"
+  },
+  "EDW2": {
+    "hash": "fd1c3c2fa6d97ace629511694a00f7dddc7314b57c62a81b22e9434d438c135c",
+    "de": {
+      "full": "DeerWalk Nepal Pvt. Ltd. — Software nach Kundenanforderungen entwickelt und Lösungen bereitgestellt.",
+      "line": "Software nach Kundenanforderungen entwickelt und Lösungen bereitgestellt."
+    }
+  },
+  "ESUN1": {
+    "hash": "b9e29b43428bdc3a4a50d9a056221b664f0a390ced96a076a0e4fa5d92fc8e63",
+    "de": {
+      "full": "Software Engineer, Sunrise System Nepal Pvt. Ltd., 1. Juni 2007 – 31. August 2009.",
+      "line": "Software Engineer · Sunrise System Nepal Pvt. Ltd. | 06/2007 – 08/2009"
+    },
+    "short": "Software Engineer · Sunrise System Nepal Pvt. Ltd. | 06/2007 – 08/2009"
+  },
+  "ESUN2": {
+    "hash": "491ee3ad72b13d946bb2b67322391c8be4d373ad18afba1c86b04ca87e932c7f",
+    "de": {
+      "full": "Sunrise System Nepal Pvt. Ltd. — Client-Server-Anwendungen für Unternehmen auf Basis von .NET sowie E-Commerce-Websites mit C# und VB.NET entwickelt.",
+      "line": "Client-Server-Anwendungen für Unternehmen auf Basis von .NET sowie E-Commerce-Websites mit C# und VB.NET entwickelt."
+    }
+  },
+  "ESUN3": {
+    "hash": "a89933efe5656fb985675453c5e8cb3f3e177df535ec5e800b399d27a4835d18",
+    "de": {
+      "full": "Sunrise System Nepal Pvt. Ltd. — Softwareanforderungen analysiert und Projekte zur Umsetzung von Kundenanforderungen geleitet.",
+      "line": "Softwareanforderungen analysiert und Projekte zur Umsetzung von Kundenanforderungen geleitet."
+    }
+  },
+  "ESUN4": {
+    "hash": "e90730fe9f6e5b15c415f26d6934cbf73d7646af4e7c70365d82847f46b846be",
+    "de": {
+      "full": "Sunrise System Nepal Pvt. Ltd. — Auf Englisch mit internationalen Kunden kommuniziert.",
+      "line": "Auf Englisch mit internationalen Kunden kommuniziert."
+    }
+  },
+  "EDAS1": {
+    "hash": "eb6c73c56478ccb6ba4de71d4ef2d8847084f66779f3167b29fe529957762422",
+    "de": {
+      "full": "Software Engineer, Data Analysis and Software Solutions Pvt. Ltd. (DASS), 17. Mai 2005 – 31. Mai 2007.",
+      "line": "Software Engineer · Data Analysis and Software Solutions Pvt. Ltd. (DASS) | 05/2005 – 05/2007"
+    },
+    "short": "Software Engineer · Data Analysis and Software Solutions Pvt. Ltd. (DASS) | 05/2005 – 05/2007"
+  },
+  "EDAS2": {
+    "hash": "d322d28bb4b5c02d4d8f9d0136559fb5af8b3652f743c6d5ea1b51756e5eced9",
+    "de": {
+      "full": "Data Analysis and Software Solutions Pvt. Ltd. (DASS) — In der Softwareabteilung an Projekten zur Softwareentwicklung mitgewirkt.",
+      "line": "In der Softwareabteilung an Projekten zur Softwareentwicklung mitgewirkt."
+    }
+  },
+  "EHCE1": {
+    "hash": "edb3a0440625a2ef9299ccdbd1d5516ecdea0625aeec6f8a7530c0542306ebe8",
+    "de": {
+      "full": "Teilzeitdozent am Himalaya College of Engineering, November 2005 – Mai 2006, parallel zur Tätigkeit bei DASS.",
+      "line": "Dozent in Teilzeit · Himalaya College of Engineering | 11/2005 – 05/2006 · parallel zu DASS"
+    },
+    "short": "Part-time Lecturer · Himalaya College of Engineering | 11/2005 – 05/2006 · concurrent with DASS"
+  },
+  "EHCE2": {
+    "hash": "511923f5db7049b69d2c870c730974c2fa442791ca6dcfdaa50e07331c8a41a0",
+    "de": {
+      "full": "Himalaya College of Engineering — Rechnerarchitektur und Rechnerentwurf sowie Visual Basic unterrichtet.",
+      "line": "Rechnerarchitektur und Rechnerentwurf sowie Visual Basic unterrichtet."
+    }
+  },
+  "EHCE3": {
+    "hash": "905fc7535fb313fbe0f5a8bbef923092a8da975cbe67199f495cbf89db1b8dc3",
+    "de": {
+      "full": "Himalaya College of Engineering — Laborübungen in C, C++ und Rechnernetzen betreut.",
+      "line": "Laborübungen in C, C++ und Rechnernetzen betreut."
+    }
+  },
+  "EHCE4": {
+    "hash": "8681436f2afa27b1b5a1262ac5b297d8bf92f1d606ad6dab268adbb2b4f25491",
+    "de": {
+      "full": "Himalaya College of Engineering — Bei der Koordination akademischer Aktivitäten mitgewirkt.",
+      "line": "Bei der Koordination akademischer Aktivitäten mitgewirkt."
+    }
+  },
+  "EFX1": {
+    "hash": "43355467f2bd2a5dc704ff8f910ff8066da141e09d6e464f10f36c95070a4b57",
+    "de": {
+      "full": "Devisenhandelssoftware für mehrere japanische Unternehmen entwickelt.",
+      "line": "Devisenhandelssoftware für mehrere japanische Unternehmen entwickelt."
+    }
+  },
+  "VP01": {
+    "hash": "336c28f9c15f10dfdd1858d689d304c1a58460aad06d06bb6b9f22eb3122eb88",
+    "de": {
+      "full": "KI-Agenten für E-Commerce und Telekommunikation mit LangChain, LangGraph, LangSmith, LLM-APIs und Streamlit entwickelt.",
+      "line": "KI-Agenten für E-Commerce und Telekommunikation mit LangChain, LangGraph, LangSmith, LLM-APIs und Streamlit entwickelt."
+    }
+  },
+  "VP02": {
+    "hash": "8d6351b1659db1fe96ea6e214d5f6c5a74d1ca6e7aadc4f6836cfc9c78475389",
+    "de": {
+      "full": "Retrieval-Augmented Generation (RAG) mit ChromaDB und Hugging Face Transformers implementiert.",
+      "line": "Retrieval-Augmented Generation (RAG) mit ChromaDB und Hugging Face Transformers implementiert."
+    }
+  },
+  "VP03": {
+    "hash": "e0545f4cd8eb732e6547bd9ab3272c3223e6ee3b1b4c635b4ddfe4ace567f41e",
+    "de": {
+      "full": "OpenCV-Pipelines zur Bildanalyse und Datenextraktion entwickelt.",
+      "line": "OpenCV-Pipelines zur Bildanalyse und Datenextraktion entwickelt."
+    }
+  },
+  "VP04": {
+    "hash": "324c9cc3453caee57c3d1b1c136bda801c4c0ad3e561c22e1c171596d7b9e902",
+    "de": {
+      "full": "Daten mit NumPy, pandas, Matplotlib und Plotly verarbeitet und visualisiert.",
+      "line": "Daten mit NumPy, pandas, Matplotlib und Plotly verarbeitet und visualisiert."
+    }
+  },
+  "VP05": {
+    "hash": "01cea7833c37f8e2bdfde81a34f43555f74fe96a9773316242f3d1ce66003a49",
+    "de": {
+      "full": "Daten mit Pydantic validiert.",
+      "line": "Daten mit Pydantic validiert."
+    }
+  },
+  "VP06": {
+    "hash": "3357935cb687e3dbad203fbc3919848578a6f72b622c2a91e3db12477a0f554a",
+    "de": {
+      "full": "1&1 Telecommunication SE (2021–2025) — Automatisierungsskripte und interne Werkzeuge für Softwareentwicklung und Tests entwickelt.",
+      "line": "Automatisierungsskripte und interne Werkzeuge für Softwareentwicklung und Tests entwickelt."
+    }
+  },
+  "VP07": {
+    "hash": "a2a0ce477997d8bf477c6f82ece240653cc9d522a5a504429fc6480eba91894b",
+    "de": {
+      "full": "Einsatz über Javaji bei 1&1 (2019–2021) — Einen Tarifgenerator mit Python und Docker konzipiert und entwickelt, um die Tarifkonfiguration zu automatisieren und den manuellen Aufwand zu reduzieren.",
+      "line": "Tarifkonfiguration mit Python und Docker automatisiert und dadurch den manuellen Aufwand reduziert."
+    },
+    "short": "Automated tariff configuration using Python and Docker, reducing manual work."
+  },
+  "VD01": {
+    "hash": "371f9e7099a0296d9c2625662761bd8542b5cc821f8557ffacec4674e50a2442",
+    "de": {
+      "full": "Spring-Boot-Anwendungen containerisiert und mit Docker, Docker Swarm, Kubernetes und Helm in Test- und Produktionsumgebungen bereitgestellt.",
+      "line": "Spring-Boot-Anwendungen containerisiert und mit Docker, Docker Swarm, Kubernetes und Helm in Test- und Produktionsumgebungen bereitgestellt."
+    }
+  },
+  "VD02": {
+    "hash": "ac7cd45872550da86d439e0c96044144f512547b8d0d1e0e9c48ff8a162038d4",
+    "de": {
+      "full": "Die Systemkonfiguration auf OCI mit Ansible automatisiert.",
+      "line": "Die Systemkonfiguration auf OCI mit Ansible automatisiert."
+    }
+  },
+  "VD03": {
+    "hash": "08c6e2b862c633aec04894ede81ea235a2643d95b6241412ff2d11e3e35f806e",
+    "de": {
+      "full": "Jenkins-Pipelines mit automatisierten Tests, statischer Codeanalyse, Helm-Deployments und Bash-Skripten erstellt.",
+      "line": "Jenkins-Pipelines mit automatisierten Tests, statischer Codeanalyse, Helm-Deployments und Bash-Skripten erstellt."
+    }
+  },
+  "VD04": {
+    "hash": "78e9d20612abd13d4ddecf0bbc299c0c95ccaa091559fb116fad6ab6655ac956",
+    "de": {
+      "full": "Monitoring und Alarmierung für Anwendungs- und Systemmetriken mit Prometheus und Grafana eingerichtet.",
+      "line": "Monitoring und Alarmierung für Anwendungs- und Systemmetriken mit Prometheus und Grafana eingerichtet."
+    }
+  },
+  "VPS1": {
+    "hash": "60bd4e1ec6c25654d3455ed80a93d95cf6bb0600acac07731505818f405bd971",
+    "de": {
+      "full": "Prompt Engineering",
+      "line": "Prompt Engineering"
+    }
+  },
+  "VPS2": {
+    "hash": "7dde1cc76c3bb25aa33d47b69285e0aa7d11ab4cfa6d600610846488bbeb68e1",
+    "de": {
+      "full": "Feinabstimmung von Modellen (Fine-Tuning)",
+      "line": "Feinabstimmung von Modellen (Fine-Tuning)"
+    }
+  },
+  "VPS3": {
+    "hash": "2131f434c3cbcb0140434681cf91b4ee3da44896c60b79ed4795d2308fad5448",
+    "de": {
+      "full": "OpenAI APIs",
+      "line": "OpenAI APIs"
+    }
+  },
+  "VPS4": {
+    "hash": "48ad712ac894e802836f676a292252af05253f9358b3243f3b35b0c906aa36aa",
+    "de": {
+      "full": "LlamaIndex",
+      "line": "LlamaIndex"
+    }
+  },
+  "VPS5": {
+    "hash": "765d401ffed66641b014022e566790b0ddf7c84a865dcd3285815dffb0ccb63d",
+    "de": {
+      "full": "PyTorch",
+      "line": "PyTorch"
+    }
+  },
+  "VPS6": {
+    "hash": "03d8dd6ca1e5ddfe8ddc1ee6e32f2a9f3bafccab3bd34360baab391309ec05d7",
+    "de": {
+      "full": "scikit-learn",
+      "line": "scikit-learn"
+    }
+  },
+  "VPS7": {
+    "hash": "b911a618da0b5dc844bb828d4fd0391b63f2fc3b25ce0c926066491dd471c70f",
+    "de": {
+      "full": "Flask",
+      "line": "Flask"
+    }
+  },
+  "VPS8": {
+    "hash": "f9ab30e9ae77446434831f9f76c499c829caf1c8276dbaaa4cd57411698a9b55",
+    "de": {
+      "full": "Django",
+      "line": "Django"
+    }
+  },
+  "VPS9": {
+    "hash": "41243f916b06eab9e8473438d8ab95922d240bbfc774524f232e2c8d3c0e3d4f",
+    "de": {
+      "full": "asyncio",
+      "line": "asyncio"
+    }
+  },
+  "VPS10": {
+    "hash": "585b9724ed2282ca46595aea1442e490128894a2d440916ee660a9dff575b2c8",
+    "de": {
+      "full": "Celery",
+      "line": "Celery"
+    }
+  },
+  "VPS11": {
+    "hash": "42970e211da0f37e7efb606ddb8b4ee5dde722d8fc0d804d49c7d5b898c919f0",
+    "de": {
+      "full": "pytest",
+      "line": "pytest"
+    }
+  },
+  "VPS12": {
+    "hash": "991bf3049614798a5aec7b8645ea6046733e3f1e345f1c36022be042df926e95",
+    "de": {
+      "full": "SQL",
+      "line": "SQL"
+    }
+  },
+  "VDS1": {
+    "hash": "61bcf0d65b3007ac747401ed6b6f61154046ab540ec06b6589bc85df215bee0a",
+    "de": {
+      "full": "AWS-Dienste – EC2, S3, IAM, VPC und Lambda",
+      "line": "AWS-Dienste – EC2, S3, IAM, VPC und Lambda"
+    }
+  },
+  "VDS2": {
+    "hash": "e5437d3e1e42c815cdd74c4ca485ad82d8063cb3761d21b1586486ed79e39d1e",
+    "de": {
+      "full": "Docker Compose",
+      "line": "Docker Compose"
+    }
+  },
+  "VDS3": {
+    "hash": "b3dd68b272491fd34c462cb26a4f894c7fcd041038c93d7e3a821dce6a3f6b14",
+    "de": {
+      "full": "GitHub Actions",
+      "line": "GitHub Actions"
+    }
+  },
+  "VDS4": {
+    "hash": "a6f084212caca7a725443f97ef0df74fa2a5db6d100849015108e7aba342e502",
+    "de": {
+      "full": "ELK-Stack – Elasticsearch, Logstash und Kibana",
+      "line": "ELK-Stack – Elasticsearch, Logstash und Kibana"
+    }
+  },
+  "VDS5": {
+    "hash": "2c1df95a663f472fa2a7ecd69aa99612ae33afb579db123d2c0e5abeeb4d8f60",
+    "de": {
+      "full": "TCP/IP, DNS und TLS/SSL",
+      "line": "TCP/IP, DNS und TLS/SSL"
+    }
+  },
+  "VDS6": {
+    "hash": "84227f1027ad058bb5afc19e9271548818985c4aa017892f0905e05031d75b01",
+    "de": {
+      "full": "VPN und WireGuard",
+      "line": "VPN und WireGuard"
+    }
+  },
+  "VDS7": {
+    "hash": "bbaab68d9838622014c3687491c3e2d13abb8549a147f806df27b58373797854",
+    "de": {
+      "full": "Cloudflare Tunnel",
+      "line": "Cloudflare Tunnel"
+    }
+  },
+  "VDS8": {
+    "hash": "4fcf7df8e4f1490741b37cb06291f5c15a8da1b6e54e819301318566776dab53",
+    "de": {
+      "full": "Ubuntu, systemd und SSH",
+      "line": "Ubuntu, systemd und SSH"
+    }
+  },
+  "VBS1": {
+    "hash": "476e44a2dadbcac7687ce8b22e9a038710ea312fbe3dad38fc4a87dd85b4ad76",
+    "de": {
+      "full": "Bash",
+      "line": "Bash"
+    }
+  },
+  "JUP1": {
+    "hash": "a8906c1803956b3dfa6eb570bdfbd0eabaf775b646a5cbbba7ed28512245026d",
+    "de": {
+      "full": "In eigenen Python-Projekten Jupyter für Experimente mit maschinellem Lernen, Datenvisualisierung, das Einlesen von CSV- oder JSON-Daten und Aufrufe von LLM-APIs eingesetzt.",
+      "line": "In eigenen Python-Projekten Jupyter für Experimente mit maschinellem Lernen, Datenvisualisierung, das Einlesen von CSV- oder JSON-Daten und Aufrufe von LLM-APIs eingesetzt."
+    }
+  }
+}

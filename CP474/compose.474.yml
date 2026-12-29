@@ -1,0 +1,11 @@
+services:
+  cv-renderer:
+    volumes:
+      - ./CP474/pdf474.py:/app/pdf474.py:ro
+      - ./CP474/localize.py:/app/localize.py:ro
+      - ./CP474/cache-de.json:/app/cache-de.json:ro
+    environment:
+      TRANSLATOR_URL: "http://10.0.0.13:8081/v1/chat/completions"
+      TRANSLATOR_MODEL: "gemma-4-E2B-it-UD-Q4_K_XL.gguf"
+      CACHE_DB: "/cache/strings474.db"
+    command: ["uvicorn", "pdf474:app", "--host", "0.0.0.0", "--port", "8090", "--no-access-log"]
