@@ -76,9 +76,17 @@ def detail(section, text, de):
         return line(bold(title) + (r'\hfill\quad{\color{cpSoft}\small ' + esc(' · '.join(rest)) + '}' if rest else ''))
     if section in ('Professional training','Weiterbildung'):
         return row(title, rest)
-    if section in ('Earlier experience','Frühere Stationen'):
+    if section in ('Earlier experience','Frühere Stationen','Other experience','Weitere Berufserfahrung'):
         return row(title, rest)
     return cmd('CPline', text)
+
+def skills_row(label, content):
+    # Align wrapped names as well as the first line. Give long compound words the full line.
+    if max(map(len, label.split()), default=0) > 17 or len(label) > 34:
+        return cmd('CPskills', label, content)
+    return (r'\CPspace{5}\noindent\parbox[t]{0.235\linewidth}{\raggedright\bfseries '
+            + esc(label) + r'}\hfill\parbox[t]{0.74\linewidth}{\raggedright '
+            + esc(content) + r'}\par')
 
 def build(raw,lang,letter,level):
     raw=raw.replace('‑','-').replace('‐','-').replace(' ',' ')
@@ -125,8 +133,8 @@ def build(raw,lang,letter,level):
             elif k=='p':
                 if not sec:body.append(cmd('CPsummary',s))
                 elif sec in ('Eigenständige Projekte','Independent projects','Projets personnels','Proyectos personales'):
-                    body.append(cmd('CPlead' if re.search(r'^(Seit |Since |Depuis |Desde )| since ',s,re.I) else 'CPbullet',s))
-                elif sec in ('Kenntnisse','Skills','Compétences','Competencias') and ' · ' in s:body.append(cmd('CPskills',*s.split(' · ',1)))
+                    body.append(cmd('CPlead' if re.search(r'^(Seit |Since |Depuis |Desde |[0-9]{2}/[0-9]{4})| since ',s,re.I) else 'CPbullet',s))
+                elif sec in ('Kenntnisse','Skills','Compétences','Competencias') and ' · ' in s:body.append(skills_row(*s.split(' · ',1)))
                 elif page==2 and lang in ('de','en'):body.append(detail(sec,s,de))
                 else:body.append(cmd('CPline',s))
         if not second:raise ValueError('Missing continuation section')
